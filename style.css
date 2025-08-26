@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    font-family: 'montserrat', sans-serif;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    max-width: 21.438rem;
+    height: 38.188rem;
+    background-color:white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.mobile-view {
+    max-width: 21.438rem;
+    min-height: 15rem;
+}
+
+.desktop-view {
+    display: none;
+}
+ 
+main{
+    padding: 1.313rem 1.563rem 1.438rem 1.563rem;
+}
+
+.Perfume{
+    font-size: 0.75rem;
+    line-height: 1.438rem;
+    font-weight: 500;
+    letter-spacing: 0.313rem;
+    color: #888;
+}
+h1 {
+    font-family: 'Fraunces',sans-serif;
+    font-size: 1.5rem;
+    margin: 12px 0;
+    color: #222;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.prices {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.sale-price {
+    font-size: 1.8rem;
+    font-family: 'Fraunces',serif;
+    font-weight: bold;
+    color: #3c8067;
+}
+
+.list-price {
+    text-decoration: line-through;
+    color: #999;
+}
+
+button {
+    width: 100%;
+    background-color: #3c8067;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    cursor: pointer;
+background-color:#2e6551 ;
+}
+
+@media (min-width:768px) {
+    #container {
+        flex-direction: row;
+        max-width: 700px;
+    }
+    .mobile-view{
+        display: none;
+    }
+    .desktop-view{
+        display: block;
+        width: 50%;
+        object-fit: cover;
+    }
+    main {
+width: 50%;
+padding: 30px;
+    }
+}
